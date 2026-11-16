@@ -1,0 +1,27 @@
+series,date,salary,status,source
+Princeton (actual),2016-12-01,47484,actual,"NIH NRSA level 0 (FY2017), Princeton followed NIH"
+Princeton (actual),2018-05-01,48432,actual,NIH NRSA level 0 (FY2018)
+Princeton (actual),2018-12-01,50004,actual,NIH NRSA level 0 (FY2019)
+Princeton (actual),2020-02-01,52704,actual,NIH NRSA level 0 (FY2020)
+Princeton (actual),2021-01-01,53760,actual,"NIH NRSA level 0 (FY2021); Daily Princetonian, Apr 2022"
+Princeton (actual),2022-06-01,54840,actual,"NIH NRSA level 0 (FY2022); Daily Princetonian, Jan 2023"
+Princeton (actual),2023-03-01,65000,actual,"Princeton announcement, Jan 27, 2023 (effective Mar 1, 2023)"
+"University latest counter (Jul 7, 2026)",2026-07-01,68000,proposal,"Counter - Compensation 5 (latest University), PUPS-UAW tracker"
+"University latest counter (Jul 7, 2026)",2027-07-01,70100,proposal,"Counter - Compensation 5 (latest University), PUPS-UAW tracker"
+"University latest counter (Jul 7, 2026)",2028-07-01,73000,proposal,"Counter - Compensation 5 (latest University), PUPS-UAW tracker"
+"PUPS-UAW latest proposal (Jul 20, 2026)",2026-07-01,82000,proposal,"Compensation 6 (latest union), PUPS-UAW tracker"
+"PUPS-UAW latest proposal (Jul 20, 2026)",2027-07-01,83640,proposal,"Compensation 6 (latest union), PUPS-UAW tracker"
+"PUPS-UAW latest proposal (Jul 20, 2026)",2028-07-01,85313,proposal,"Compensation 6 (latest union), PUPS-UAW tracker"
+Weill Cornell (contract),2025-11-01,74692,contract,WCMPU-UAW contract highlights; ratified Nov 2025
+Weill Cornell (contract),2026-07-01,75812,contract,WCMPU-UAW contract highlights; ratified Nov 2025
+Weill Cornell (contract),2027-07-01,76949,contract,"WCMPU-UAW contract highlights; ratified Nov 2025; contract ends June 30, 2028"
+Mount Sinai (status quo continues),2025-07-01,74692,status quo,"SPOC-UAW contract step; contract expired June 30, 2026, no public renewal terms"
+Columbia (contract),2025-07-01,72116,contract,Columbia 2023-2026 contract
+Columbia (contract),2026-10-30,74000,contract,"Columbia 2026-2029 contract, 'after ratification' (vote closed Oct 30, 2026)"
+Columbia (contract),2027-07-01,74500,contract,"Columbia 2026-2029 contract, 'after ratification' (vote closed Oct 30, 2026)"
+Columbia (contract),2028-07-01,75000,contract,"Columbia 2026-2029 contract, 'after ratification' (vote closed Oct 30, 2026)"
+"Penn union proposal (Mar 12, 2026)",2026-10-01,85000,proposal,"RAPUP-UAW Compensation P1; effective 90 days before ratification (date unknown, shown from Oct 2026 like the other peers)"
+"Penn union proposal (Mar 12, 2026)",2027-07-01,87550,proposal,"RAPUP-UAW Compensation P1; July 1 raise of 3% or CPI, whichever is greater (see UNION_YEARLY_RAISE)"
+"Penn union proposal (Mar 12, 2026)",2028-07-01,90176,proposal,"RAPUP-UAW Compensation P1; July 1 raise of 3% or CPI, whichever is greater (see UNION_YEARLY_RAISE)"
+HHMI (status quo continues),2023-04-09,70000,actual,"HHMI postdoctoral associate scale, effective 4/9/2023; still $70,000 in Oct 2026 postings"
+NIH NRSA level 0 (status quo continues),2026-03-18,63480,actual,"NIH FY2026 NRSA postdoctoral stipend, level 0 (NOT-OD-26-044)"
