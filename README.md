@@ -1,6 +1,6 @@
 # Princeton postdoc starting salaries
 
-What a new postdoc at Princeton is paid, how that has changed since 2016, what Princeton and the postdoc union (PUPS-UAW) have each offered in bargaining, and how those offers compare with other institutions. Data as of November 14, 2026.
+What a new postdoc at Princeton is paid, how that has changed since 2016, what Princeton and the postdoc union (PUPS-UAW) have each offered in bargaining, and how those offers compare with other institutions. Data as of November 14, 2026; bargaining proposals as of December 3, 2026.
 
 Everything here is about the **starting** salary: the minimum for a postdoc with no prior postdoc experience. It doesn't cover associate research scholars, experience steps, or raises for people already employed. Inflation-adjusted figures are in October 2026 dollars, using the Bureau of Labor Statistics consumer price index for the Northeast.
 
@@ -8,7 +8,7 @@ Everything here is about the **starting** salary: the minimum for a postdoc with
 - **A postdoc petition moved it.** Eight days after a January 19, 2023 letter from postdocs asking for $68,500, Princeton raised the minimum to $65,000 (an 18.5% raise), effective March 1, 2023.
 - **Inflation has since erased that raise.** Northeast prices are up 13.5% since March 2023. Today's $65,000 buys about what the 2016 minimum did ($65,399 in October 2026 dollars).
 - **Princeton's margin over NIH has mostly disappeared.** In March 2023, $65,000 was 15.1% above the NIH minimum of $56,484. Today NIH pays $63,480, and Princeton's floor is only 2.4% higher.
-- **Princeton's 2028 offer would be worth less than the 2023 raise.** Its July 2028 rate of $73,000 would be worth about $69,300 in today's dollars, assuming 3% yearly inflation. The March 2023 raise to $65,000 was worth $73,756 in today's dollars when it took effect.
+- **Princeton's 2028 offer would be worth less than the 2023 raise.** Its July 2028 rate of $74,000 would be worth about $70,300 in today's dollars, assuming 3% yearly inflation. The March 2023 raise to $65,000 was worth $73,756 in today's dollars when it took effect.
 - **Princeton's offer trails nearby peers.** Unionized postdocs at Columbia, Weill Cornell and Mount Sinai start at $74,000–$75,812. HHMI's minimum is $70,000.
 
 ## Princeton's starting salary since 2016
@@ -34,7 +34,7 @@ The shaded area assumes 3% yearly inflation after October 2026.
 | Mount Sinai | $74,692 | Contract expired June 2026; status quo continues while a new one is bargained |
 | Columbia | $74,000 from ratification (Oct 2026); $75,000 by July 2028 | Ratified contract, 2026–2029 |
 | HHMI | $70,000 | Minimum since April 2023; status quo continues |
-| Princeton (University offer) | $68,000 from July 2026; $73,000 by July 2028 | Latest counter, July 7, 2026 |
+| Princeton (University offer) | $70,000 from ratification; $74,000 by July 2028 | Latest counter, November 9, 2026 |
 | Princeton (current) | $65,000 | Since March 2023 |
 | NIH NRSA, level 0 | $63,480 | FY2026; status quo continues |
 
