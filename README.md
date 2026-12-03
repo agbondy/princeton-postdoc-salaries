@@ -31,7 +31,7 @@ The shaded area assumes 3% yearly inflation after October 2026.
 |---|---|---|
 | Penn (union proposal) | $85,000, then CPI or 3% a year | Proposal, March 2026; Penn hasn't countered |
 | Weill Cornell | $75,812 from July 2026; $76,949 from July 2027 | Ratified contract, through June 2028 |
-| Mount Sinai | $74,692 | Contract expired June 2026; status quo continues while a new one is bargained |
+| Mount Sinai | $74,692 | Contract expired June 2026; status quo continues while a new one is bargained. Latest offers: Mount Sinai $75,000 (Nov 9, 2026), union $85,000 (Nov 20, 2026) |
 | Columbia | $74,000 from ratification (Oct 2026); $75,000 by July 2028 | Ratified contract, 2026–2029 |
 | HHMI | $70,000 | Minimum since April 2023; status quo continues |
 | Princeton (University offer) | $70,000 from ratification; $74,000 by July 2028 | Latest counter, November 9, 2026 |
@@ -70,10 +70,13 @@ jupyter nbconvert --to notebook --execute --inplace princeton_postdoc_salaries.i
 **Peer institutions**
 - Columbia:
   - [2026–2029 contract](https://humanresources.columbia.edu/sites/humanresources.columbia.edu/files/content/Documents/Postdoctoral%20Workers%20CBA%20-%20UAW%20Local%204100%20-%202026%20-%202029.pdf) (minimums on page 8)
-  - [HR union page](https://humanresources.columbia.edu/content/columbia-postdoctoral-workers-uaw-local-4100)
+  - [2023–2026 contract](https://columbiapostdocunion.org/wp-content/uploads/2023/11/Postdoctoral-Workers-CBA-UAW-Local-4100-2023-2026-BOOKMARKS.pdf) (page 8)
+  - [ratification vote result](https://columbiapostdocunion.org/cpw-contract-ratification-vote-results/)
   - [union site](https://columbiapostdocunion.org/)
 - Weill Cornell: [WCMPU-UAW contract highlights](https://wcmpostdocunion.org/ta-highlights/)
-- Mount Sinai: [SPOC-UAW contract page](https://sinaipostdocunion.org/tentative-agreement/)
+- Mount Sinai:
+  - [SPOC-UAW contract page](https://sinaipostdocunion.org/tentative-agreement/)
+  - [SPOC-UAW Local 4100 proposal tracker](https://docs.google.com/spreadsheets/d/1rkTLoHwar12iohvn6N9Ubz57r75UGJXYxjLYk6oAxoE): [Mount Sinai proposal](https://drive.google.com/file/d/11JtbXX3Zwl8CzDodPF0JpXppGYH2OXTT/view) (Nov 9, 2026), [union counterproposal](https://drive.google.com/file/d/1WhYYO7CCMXBVDhoieZTZ5Emr24659tK5/view) (Nov 20, 2026)
 - Penn:
   - [RAPUP-UAW bargaining portal](https://pennpostdocunion.org/bargaining-portal/)
   - [Compensation Proposal 1](https://drive.google.com/file/d/1LXaI8mGcRjGfGodnTKRf9f9otiJd1dyd/view) (Mar 12, 2026)
